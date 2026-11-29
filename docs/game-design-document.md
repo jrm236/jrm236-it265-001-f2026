@@ -129,13 +129,13 @@ Combat is facilitated through dice rolls. When an attack is performed by any uni
 
 An example of this is:
 
-Unit 1 (Attacker): Rolls 4
-Unit 2 (Defender): Armor Value = 3
-4 > 3
-Unit 2 can take damage from Unit 1
-Unit 1 (Attacker): Damage Dice = 1d4 + 1
-Unit 1 (Attacker): Rolls 5
-Unit 2 takes 5 damage from Unit 1
+1. Unit 1 (Attacker): Rolls 4
+2. Unit 2 (Defender): Armor Value = 3
+3. 4 > 3
+4. Unit 2 can take damage from Unit 1
+5. Unit 1 (Attacker): Damage Dice = 1d4 + 1
+6. Unit 1 (Attacker): Rolls 5
+7. Unit 2 takes 5 damage from Unit 1
 
 Alongside this, each unit has a notated Attack Range stat. Range is calculated by using the distance of squares from the unit. Melee units generally have a range of 1, meaning they can only attack adjacent units, while some other units have a range of 2, meaning they can attack from a distance. Attack Range and subsequently accuracy can be affected by terrain pieces placed on the board before a game begins. Terrain pieces generally have the effect of not being able to be passed through, but some terrain pieces function as "cover," reducing or nullifying the damage of ranged attacks dealt through them.
 
@@ -147,33 +147,63 @@ The main economy of this game is through allocating Action and Faction Points ev
 
 A graphical description of how each screen is related to every other and a description of the purpose of each screen.
 
+Main Menu --> Faction Selection Screen --> Game Board Appears --> Player 1 Placement --> Player 2 Placement --> Match Begins --> Game End Screen --> Main Menu
+
+- Main Menu
+
+This screen is to facilitate the start of a match. The players can hit a start button to begin the match and move the screen to the faction selection screen.
+
+- Faction Selection
+
+In this screen, each player will be able to select their faction and units. Once both players have selected their units, they can hit a button to confirm selection and move to the main game area.
+
+- Game Area
+
+The game area is where the main gameplay loop occurs. The players can place down, move, and attack on this screen until the game has hit its ending condition.
+  
+- Game End
+
+This screen will simply show who won the match and show a button to go back to the main menu to reset the game.
+
 ### Game Options
 
 What are the options and how do they affect gameplay and mechanics?
 
-Replaying and Saving.
+The basic options include a return to main menu button and an options menu that has sliders for volume.
 
 ### Replay and Savings
 
+N/A
+
 ### Cheats and Easter Eggs
+
+N/A
 
 ## The Story, Setting, and Character
 
 ### Story and Narrative
 
-Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
+Mist Marchers takes place in a world affected by a mysterious mist. The mist has spread into many of the inhabited regions of the world, transforming people and any other living creatures within it into altered and more beast-like forms. Different factions enter these zones covered in mist for their own reasons. Some factions seek power, while others attempt to control the corruption caused by it. The factions that the players control within the game are representative of the different factions that may encounter one another within these mist zones.
 
 ### Game World
 
 #### General look and feel of the World
 
+The world uses a dark-fantasy visual style that is influenced by many medieval fantasy elements. Additional visual influence comes from other media such as the 40k and Bloodborne universes.
+
 #### Areas
 
 including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
 
+Battles occur on a 6x6 grid that represents the different zones that the mist may be covering, such as forests, mountains, and rivers.
+
 ### Characters
 
 Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
+
+The characters within the game are the different units that come from the factions. Each faction has a unique identity, with the Tier 3 unit representing a capstone unit of a faction, being someone who would have some sort of status within the faction.
+
+For example, the currently available factions are: The Fungal Crusaders, Demonic Horde, and Carrion Crows. The Tier 3 unit of the Fungal Crusaders is named The Paladin of Mushrooms and is effectively a knight of the crusaders whose spores have fully integrated themselves into the fungal hivemind, giving them full control over the resistant power of the spores to resist the effects of the mist while being able to more effectively lead other units of the Crusaders. On the other hand, the Tier 3 unit of the Carrion Crows named the Crow Executioner functions as the bodyguard of the other units within the faction, which are different researchers who are exploring the mist to study it.
 
 ## Levels
 
@@ -183,19 +213,27 @@ Each level should include a synopsis, the required introductory material (and ho
 
 ### Training level
 
+N/A
+
 ## Interface
 
 ### Visual System
 
 If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
 
+The HUD should display the unit information card, available actions for the unit, the action timeline, current action points, and the faction points for both players.
+
 ### Control System
 
-How does the game player control the game?   What are the specific commands?
+How does the game player control the game? What are the specific commands?
+
+The game is mainly controlled through the action buttons and end turn button. In detail, there are the move, attack, faction ability, and end turn buttons. 
 
 ### Audio, Music, Sound Effects
 
 ### Help System
+
+Currently, the design relies on visual feedback such as highlighting valid squares the player can interact with depending on the action. Other than that, the units also include different icons that indicate what the stat means, such as a heart next to the HP stat or a shield next to the Armor stat.
 
 ## Artificial Intelligence
 
@@ -205,17 +243,25 @@ The active opponent that plays against the game player and therefore requires st
 
 ### Non-combat and Friendly Characters
 
+N/A
+
 ### Support AI
 
-Player and Collision Detection, Path-finding.
+N/A
 
 ## Technical
 
 ### Target Hardware
 
+The game is designed to be playable on PC and uses the mouse to facilitate actions.
+
 ### Development Hardware and Software (including game engine)
 
+The engine that I am using to make this game is the Unity Engine. Alongside this I am using other creative tools like Aseprite and Photoshop to create the different assets for the game.
+
 ### Network requirements
+
+N/A
 
 ## Game Art
 
