@@ -34,7 +34,7 @@ Mist Marchers uses pixel art as the main visual style. The game itself is based 
 
 ### Gameplay
 
-During the player turn phases, players can choose multiple actions depending on their available Action Points and Faction Points. Action Points can be used to activate a player's units, allowing them to attack, move, and use a faction's special ability through the use of Faction Points. Faction Points are a non-renewable resource, with players gaining 3 at the start of the match, meaning they can activate their faction's unique ability a total of 3 times in a match. These faction abilities can have different build-defining effects, such as allowing a player to select an owned unit to heal by 1d4 hp, or gaining a bonus to attack if a condition is fulfilled.
+During the player turn phases, players can choose multiple actions depending on their available Action Points and Faction Points. Action Points can be used to activate a player's units, allowing them to attack, move, and use a faction's special ability through the use of Faction Points. Faction Points are a non-renewable resource, with players gaining three at the start of the match, meaning they can activate their faction's unique ability a total of three times in a match. These faction abilities can have different build-defining effects, such as allowing a player to select an owned unit to heal by 1d4 hp, or gaining a bonus to attack if a condition is fulfilled.
 
 #### Game progression
 
@@ -50,7 +50,7 @@ A match progresses through each of these phases:
 
 #### Mission/challenge Structure
 
-The players are faced with the challenge of defeating the opposing player's units while keeping their squad alive. As such, players must make multiple tactical decisions throughout the course of a match, such as who to activate, which positions are the best to be in, whether or not a unit should attack, which enemy should be targeted, or when to use a faction ability. 
+N/A
 
 #### Puzzle Structure
 
@@ -60,9 +60,20 @@ N/A
 
 What are the objectives of the game?
 
+The players are faced with the objective of defeating the opposing player's units while keeping their squad alive. As such, players must make multiple tactical decisions throughout the course of a match, such as who to activate, which positions are the best to be in, whether or not a unit should attack, which enemy should be targeted, or when to use a faction ability. 
+
 #### Play Flow
 
 How does the game flow for the game player?
+
+1. At the beginning of a turn, a player receives three action points.
+2. The player can select any of their units and see their stats.
+3. Selecting a unit will cause additional actions to appear on the screen, such as Move or Attack.
+4. The player can select any of these actions and move/select accordingly, spending action points automatically.
+5. A unit that has been activated through the prior action can move then attack, with attacking ending the activation automatically.
+6. A unit may be activated multiple times during the same turn if enough action points are remaining.
+7. The player may end the turn manually after completing their desired actions.
+8. The other player then receives three action points, and their turn begins.
 
 ### Mechanics
 
@@ -70,25 +81,67 @@ What are the rules to the game, both implicit and explicit.  This is the model o
 
 #### Physics
 
-How does the physical universe work?
+N/A
 
 #### Movement
+
+Movement is orthogonal across the 6x6 grid. Units can move up, down, left, and right, but they can't move diagonally. Each unit has a movement stat on their info card that determines how many spaces they can move during an action. Units can't pass through a cell that already contains a unit or terrain piece. When the movement action is selected, all available spaces are highlighted around the selected unit. The player can drag and drop the unit they want to move to any of these available squares, with it spending action points once moved.
 
 #### Objects
 
 How to pick them up and move them?
 
+In Mist Marchers, the main interactable "objects" are unit tokens, info cards, and action buttons. During the placement phase, each player's available units are shown at the bottom of the screen, with the players being able to drag and drop the units to their desired spawn locations. In a main turn, the player similarly can drag and drop a unit to move them to a desired square. Other than that, units and buttons can be interacted with / selected by clicking.
+
 #### Actions
 
 including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
+
+- Select Unit
+
+The player selects a unit by clicking on it. Doing so will show any info about the selected unit and the available actions.
+
+- Move
+
+Hitting the move button will display valid squares the unit can move to. The player can drag and drop the unit to any of these squares to move it.
+
+- Attack
+
+Selecting the attack button will similarly cause the valid squares to attack to appear. The cursor also changes to a sword, and the player can select any enemy unit within the range of the attacking unit to damage them.
+
+- Faction Ability
+
+Selecting the faction ability button will also highlight all valid spaces that can be selected depending on the ability. 
+
+- Additional Info
+
+On the unit info card is a button that allows the player to flip the card, allowing them to see additional info about the unit such as the faction they belong to or their passives/abilities they have.
+
+- End Turn
+
+Hitting the end turn button will pass the current player's turn to the next player.
 
 #### Combat
 
 If there is combat or even conflict, how is this specifically modeled?
 
+Combat is facilitated through dice rolls. When an attack is performed by any unit, the attacker must roll a six-sided die. To successfully hit a target, the roll must be greater than the target's Armor Value, which is notated on their card and can be influenced by passives. If an attack hits, the attacker can roll its damage dice, which are also notated on their unit info card. When a unit reaches 0 HP, it is counted as dead and is removed from play.
+
+An example of this is:
+
+Unit 1 (Attacker): Rolls 4
+Unit 2 (Defender): Armor Value = 3
+4 > 3
+Unit 2 can take damage from Unit 1
+Unit 1 (Attacker): Damage Dice = 1d4 + 1
+Unit 1 (Attacker): Rolls 5
+Unit 2 takes 5 damage from Unit 1
+
+Alongside this, each unit has a notated Attack Range stat. Range is calculated by using the distance of squares from the unit. Melee units generally have a range of 1, meaning they can only attack adjacent units, while some other units have a range of 2, meaning they can attack from a distance. Attack Range and subsequently accuracy can be affected by terrain pieces placed on the board before a game begins. Terrain pieces generally have the effect of not being able to be passed through, but some terrain pieces function as "cover," reducing or nullifying the damage of ranged attacks dealt through them.
+
 #### Economy
 
-What is the economy of the game? How does it work?
+The main economy of this game is through allocating Action and Faction Points every turn. Players must decide on which unit to activate each turn, or whether or not an ability should be activated. Alongside this is an action economy with how the different units can be activated. Units are able to be activated depending on their Tier, meaning that Tier 3 units can be activated once, as they cost three action points, while Tier 1 units can be activated three times in a turn since they cost one. This adds depth to the action economy side of the game as players must decide if they want to activate their Tier 1 unit multiple times or activate their stronger units for a potential advantage.
 
 #### Screen Flow
 
