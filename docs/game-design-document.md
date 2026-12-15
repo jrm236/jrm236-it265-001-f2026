@@ -22,7 +22,7 @@ The target audience for this game is players who enjoy tactical games, tabletop 
 
 How does the player move through the game. Both through framing interface and the game itself.
 
-The players would begin from the main menu and hit a start button that would take them to a selection screen, where the players can decide on which faction they want to use. Once both factions have been selected, the game board loads and a random level is selected, placing down different terrain pieces on the board. Following this, the game enters a placement phase, where players can place down their units along their respective sides of the board. The players can drag and drop their units to their desired location and hit a button to confirm their placements. After both players have placed their units, turn 1 begins with Player 1 going first. Players alternate turns, with them receiving three Action Points that can be spent to activate units. Different unit tiers indicate the cost needed to activate them. Players can select their units, activate them, then move, attack, and use any available abilities. Turns continue up until turn 20, counting who has the most units remaining as the one who wins. The winning player is shown on the screen, and a button can be clicked to take the players back to the main menu.
+The players would begin from the main menu and see two dropdown boxes that dictate which factions each player can select. Once both factions have been selected and the Play button has been selected, the game board loads and a random level is selected, placing down different terrain pieces on the board. Following this, the game enters a placement phase, where players can place down their units along their respective sides of the board. The players can drag and drop their units to their desired location and hit a button to confirm their placements. After both players have placed their units, turn 1 begins with Player 1 going first. Players alternate turns, with them receiving three Action Points that can be spent to activate units. Different unit tiers indicate the cost needed to activate them. Players can select their units, activate them, then move, attack, and use any available abilities. Turns continue until one player has no units remaining. The winning player is shown on the screen, and a button can be clicked to take the players back to the main menu.
 
 ### Look and Feel
 
@@ -46,7 +46,7 @@ A match progresses through each of these phases:
 4. Player 1 Turn
 5. Player 2 Turn
 6. Loop 4 - 5
-7. Turn Count hits 20 / Player has no units remaining: End
+7. Player has no units remaining: End
 
 #### Mission/challenge Structure
 
@@ -147,11 +147,7 @@ The main economy of this game is through allocating Action and Faction Points ev
 
 A graphical description of how each screen is related to every other and a description of the purpose of each screen.
 
-Main Menu --> Faction Selection Screen --> Game Board Appears --> Player 1 Placement --> Player 2 Placement --> Match Begins --> Game End Screen --> Main Menu
-
-- Main Menu
-
-This screen is to facilitate the start of a match. The players can hit a start button to begin the match and move the screen to the faction selection screen.
+Main Menu / Faction Selection Screen --> Game Board Appears --> Player 1 Placement --> Player 2 Placement --> Match Begins --> Gameplay --> Game Ends --> Main Menu
 
 - Faction Selection
 
@@ -169,7 +165,7 @@ This screen will simply show who won the match and show a button to go back to t
 
 What are the options and how do they affect gameplay and mechanics?
 
-The basic options include a return to main menu button and an options menu that has sliders for volume.
+The basic options include a return to main menu button and toggling the visibility of the combat log.
 
 ### Replay and Savings
 
@@ -231,6 +227,8 @@ The game is mainly controlled through the action buttons and end turn button. In
 
 ### Audio, Music, Sound Effects
 
+N/A
+
 ### Help System
 
 Currently, the design relies on visual feedback such as highlighting valid squares the player can interact with depending on the action. Other than that, the units also include different icons that indicate what the stat means, such as a heart next to the HP stat or a shield next to the Armor stat.
@@ -257,7 +255,7 @@ The game is designed to be playable on PC and uses the mouse to facilitate actio
 
 ### Development Hardware and Software (including game engine)
 
-The engine that I am using to make this game is the Unity Engine. Alongside this I am using other creative tools like Aseprite and Photoshop to create the different assets for the game.
+The engine that I am using to make this game is the Unity Engine. Alongside this, I am using other creative tools like Aseprite and Photoshop to create the different assets for the game.
 
 ### Network requirements
 
@@ -266,5 +264,7 @@ N/A
 ## Game Art
 
 Key assets, how they are being developed.  Intended style.
+
+The game uses pixel art for it units, ui, icons, terrain, etc. The game was generally designed to resemble a combination of digital tactics RPGs and a physical tabletop game board. Theme-wise it was inspired by dark fantasy imagery from other games.
 
 Source: [cs.unc.edu](http://wwwx.cs.unc.edu/Courses/comp585-s11/585GameDesignDocumentTemplate.docx)
